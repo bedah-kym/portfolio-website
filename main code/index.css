@@ -19,11 +19,12 @@
   --fs-h1:3rem;
   --fs-h2:2.25rem;
   --fs-h3:1.25rem;
+  --fs-body:1rem;
 
   --bs:0.25em 0.25em 0.75em rgba(0,0,0,.25),
        0.25em 0.25em 0.75em rgba(0,0,0,.25);
 }
- @@media (min-width:800px) {
+ @media (min-width:800px) {
    :root{
      --fs-h1:4.5rem;
      --fs-h2:3.75rem;
@@ -42,7 +43,7 @@ body{
   color:var(--clr-dark);
   font-size:var(--fs-body);
   font-family:var(--ff-secondary);
-  line-height: 1:6;
+  line-height: 1.6;
 }
 
 img{
@@ -69,7 +70,7 @@ section{
   cursor: pointer;
   font-family:monospace;
   letter-spacing: 2px;
-  font-size: var(--fs-reg);
+  font-size: var(--fs-body);
   font-weight: var(--fw-bold);
   transition: transform 200ms ease-in-out;
 
@@ -106,7 +107,7 @@ h3:hover{
 
 .section__subtitle{
   font-size:var(--fs-h3);
-  margin: :0;
+  margin: 0;
   display: inline-block;
 }
 
@@ -126,7 +127,7 @@ h3:hover{
   font-family: cursive;
 }
 
-/* nav for learge screens */
+/* nav for large screens */
 @media (min-width:600px) {
   nav{
     background: var(--clr-accent);
@@ -173,7 +174,7 @@ h3:hover{
   }
 }
 /* hamburger nav for small screens*/
-@media (max-width:590px) {
+@media (max-width:599px) {
   nav{
     background: var(--clr-dark);
     padding: 0 1em;
@@ -281,7 +282,7 @@ h3:hover{
 
 /* myservices */
 .my-services {
-  background-image: url("C:/Users/user/Dev/portfolio website/images/photo-1519389950473-47ba0277781c.webp");
+  background-image: url("../images/photo-1519389950473-47ba0277781c.webp");
   background-color:  var(--clr-dark);
   background-blend-mode:multiply;
   color: var(--clr-light);
@@ -302,7 +303,7 @@ h3:hover{
   height:1px;
   margin:0.5em auto 1em;
   background: var(--clr-accent);
-  opacity: 0.5em;
+  opacity: 0.5;
 
 }
 .services{
@@ -330,7 +331,7 @@ h3:hover{
 .about-me{
   margin: 0 auto;
   max-width: 90%;
-  background-image: url("C:/Users/user/Desktop/PS OVERLAYS/Free Water Splash 03.png");
+  /*background-image: url("C:/Users/user/Desktop/PS OVERLAYS/Free Water Splash 03.png");*/ /* file is not in the repo; add it to images/ to re-enable */
 }
 
 @media (min-width:600px) {
@@ -407,7 +408,7 @@ h3:hover{
 
 .footer{
   /*background:#111;*/
-  background-image: url("C:/Users/user/Dev/portfolio website/images/chalk logo.png");
+  background-image: url("../images/chalk logo.png");
   /*background-blend-mode: multiply;*/
   background-size:cover;
   text-align:center;
